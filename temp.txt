@@ -1,0 +1,10 @@
+1001:    const isMainMenuCommand = ['explore_', 'boss_fight', 'npc_', 'profile', 'stats', 'stats_page_', 'inventory', 'inv_page_', 'use', 'equipment', 'skills', 'skills_cat_', 'skill_view', 'shop', 'shop_cat', 'shop_item', 'shop_refresh', 'menu', 'hunt', 'combat', 'combat_back', 'combat_skills_menu', 'equip_skill', 'unequip_skill', 'work', 'work_port_', 'travel', 'travel_loc_page_', 'travel_select_', 'travel_confirm_', 'arena', 'arena_npc', 'eq_cat_', 'eq_page_', 'eq_item_view', 'gem_', 'shop_sell_menu', 'sell_page_', 'shop_sell_item', 'prison_escape', 'die_now', 'wait_revive', 'blacksmith', 'bs_page_', 'bs_select', 'bs_enhance', 'city_menu', 'city_explore', 'port_info', 'house_menu', 'house_buy', 'house_sleep', 'house_eat', 'house_sell', 'check_timer', 'close_menu', 'search_monsters', 'rest', 'go_deeper', 'travel_city', 'guild_', 'tavern_menu', 'tavern_sleep', 'party'].some(cmd => payloadCommand?.startsWith(cmd) || payloadCommand === cmd);
+1533:        if (payloadCommand?.startsWith('explore_') || payloadCommand === 'search_monsters') {
+1548:             if (payloadCommand === 'explore_attack') {
+1556:             } else if (payloadCommand === 'explore_stealth') {
+1572:             } else if (payloadCommand === 'explore_flee') {
+1583:             const isJump = payloadCommand === 'explore_off_path'; // Try to jump
+1602:             if (payloadCommand === 'explore_drink_stream') {
+1619:             // if it's explore_leave or something else
+1623:             if (payloadCommand === 'explore_trade') {
+1638:             if (payloadCommand === 'explore_talk') {

@@ -1,0 +1,5 @@
+{
+  "name": "D&D VK Bot",
+  "description": "A Vkontakte bot for playing Dungeons & Dragons, powered by Gemini AI.",
+  "requestFramePermissions": []
+}
